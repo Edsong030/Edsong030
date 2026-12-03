@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abordagem WhatsApp · uso interno InovaSix</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f3f4f6;color:#111827;font-size:15px;line-height:1.5}
+.w{max-width:1000px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:1.6rem}h2{font-size:1.15rem;margin-bottom:10px}
+.aviso{background:#fef3c7;border:1px solid #f59e0b;border-radius:10px;padding:10px 14px;margin:14px 0;font-size:.9rem}
+.box{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:18px;margin-bottom:16px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input,select,textarea{font:inherit;padding:7px 10px;border:1px solid #d1d5db;border-radius:8px;background:#fff}
+textarea{width:100%;min-height:54px}
+details{margin-bottom:8px}summary{cursor:pointer;font-weight:600;padding:6px 0}
+details ul,details ol{padding-left:22px;margin:6px 0 10px}details li{margin-bottom:4px}
+.resumo{display:flex;flex-wrap:wrap;gap:8px}
+.pill{padding:6px 12px;border-radius:999px;background:#f3f4f6;font-size:.85rem}.pill b{margin-left:4px}
+table{width:100%;border-collapse:collapse;font-size:.88rem}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #eee}
+.lead{background:#fff;border:1px solid #e5e7eb;border-radius:14px;margin-bottom:14px;overflow:hidden}
+.lead>summary{list-style:none;padding:14px 18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.lead>summary::-webkit-details-marker{display:none}
+.lead .meta{font-size:.84rem;opacity:.7;font-weight:400}
+.st{font-size:.78rem;padding:4px 10px;border-radius:999px;font-weight:600;background:#e5e7eb}
+.body{padding:0 18px 18px}
+.passo{border-top:1px solid #f0f0f0;padding:12px 0}
+.passo h4{font-size:.92rem;margin-bottom:4px}
+.msg{background:#dcf8c6;border-radius:10px;padding:10px 12px;white-space:pre-wrap;font-size:.92rem;margin:6px 0}
+.nota{font-size:.85rem;opacity:.75}
+button,.bt{font:inherit;font-size:.85rem;padding:6px 12px;border-radius:8px;border:1px solid #d1d5db;background:#fff;cursor:pointer;text-decoration:none;color:inherit;display:inline-block}
+.bt.wa{background:#25d366;border-color:#25d366;color:#fff}
+.fixo{color:#b91c1c;font-weight:600}
+</style></head><body><div class="w">
+<h1>Abordagem WhatsApp · Dentistas em <span id="cid"></span></h1>
+<p class="nota">Página de uso interno. Não publicar. Tudo o que você marca aqui fica salvo só neste navegador.</p>
+<div class="aviso"><b>Rodada de TESTE com dados fictícios.</b> Os números (71) 90000-00XX não existem: não envie nada desta página. Numa rodada real, os dados vêm do Google Maps.</div>
+
+<div class="box row"><label>Seu nome: <input id="meunome" placeholder="ex.: Edson"></label>
+<label>Saudação: <select id="periodo"><option>bom dia</option><option>boa tarde</option></select></label>
+<span class="nota">Envie de terça a quinta, das 9h às 11h30 e das 14h às 17h. No máximo 10 a 15 primeiros contatos por dia.</span></div>
+
+<div class="box"><h2>Resumo por status</h2><div class="resumo" id="resumo"></div>
+<h2 style="margin-top:16px">Funil por canal e variante</h2><div id="funil"></div></div>
+
+<div class="box"><h2>Roteiro, objeções e cuidados</h2>
+<details><summary>Lógica da abordagem</summary><ul>
+<li>Não vendemos um site: mostramos o site DELE já pronto.</li>
+<li>Primeira mensagem curta, SEM vídeo e SEM link, com o nome da clínica no começo e terminando com uma pergunta de sim ou não.</li>
+<li>Apresentação: só "Aqui é o <i>seu nome</i>, da InovaSix."</li>
+<li>Link https://inovasix.com.br/ só depois que o lead responder. Nunca mande arquivo .html pelo WhatsApp.</li></ul></details>
+<details><summary>Roteiro quando o lead responder</summary><ol>
+<li>Pergunte de onde vêm os pacientes hoje.</li><li>Ligue a resposta ao site (quem procura no Google e não acha a clínica).</li>
+<li>Ofereça uma coisa só: colocar o site no ar com domínio, ajustes e hospedagem.</li><li>Feche com data ("Posso colocar no ar essa semana?").</li>
+<li>Depois de fechar: perfil no Google, anúncios, automação de WhatsApp, sistemas sob medida.</li></ol></details>
+<details><summary>Objeções</summary><ul>
+<li><b>"Já tenho Instagram"</b>: o Instagram é pra quem já te segue; o site é pra quem procura dentista no Google.</li>
+<li><b>"Quanto custa?"</b>: responda direto com o valor. Não invente preço: use a tabela da InovaSix.</li>
+<li><b>"Vou pensar"</b>: ofereça ajustar alguma coisa no site (foto, cor, tratamento).</li>
+<li><b>"Meu sobrinho faz site"</b>: esse aqui já está pronto, é só colocar no ar.</li>
+<li><b>"Como pegou minhas fotos?"</b>: do perfil público no Google. Se quiser, tiro do ar na hora (e tire mesmo).</li></ul></details>
+<details><summary>Diagnóstico pelos tiques</summary><ul>
+<li>1 tique: número errado ou fixo. Corrija o número, não a mensagem.</li>
+<li>2 tiques cinza: não abriu. Encurte e comece pelo nome da clínica.</li>
+<li>Azul sem resposta: teste a variante B ou mude de canal.</li>
+<li>Recepção sumiu: Instagram do dono ou visita.</li>
+<li>Depois de 20 envios: menos de 80% entregues = problema de número; menos de 10% de resposta = mensagem; respondem e não fecham = oferta/preço.</li></ul></details>
+</div>
+
+<div id="leads"></div>
+</div>
+<script>
+const D={"nicho": "dentista", "cidade": "Lauro de Freitas", "leads": [{"slug": "clinica-sorriso-vilas", "nome": "Clínica Sorriso Vilas", "bairro": "Vilas do Atlântico", "telefone": "(71) 90000-0001", "whatsapp": "5571900000001", "celular": true, "canal": "WhatsApp", "saudacao": "Dra. Camila", "avaliacoes": 214, "nota": 4.9, "instagram": "@sorrisovilas.exemplo", "depoimentos": [{"nome": "Juliana", "texto": "Atendimento impecável do começo ao fim. A Dra. explica tudo com calma e o consultório é muito confortável."}, {"nome": "Ricardo", "texto": "Fiz meu implante aqui e fui muito bem tratado. Equipe pontual e atenciosa."}, {"nome": "Patrícia", "texto": "Clínica linda, limpinha e com profissionais que passam muita segurança."}]}, {"slug": "odonto-ipitanga", "nome": "Odonto Ipitanga", "bairro": "Ipitanga", "telefone": "(71) 90000-0002", "whatsapp": "5571900000002", "celular": true, "canal": "WhatsApp", "saudacao": "Dr. Rafael", "avaliacoes": 167, "nota": 4.8, "instagram": "@odontoipitanga.exemplo", "depoimentos": [{"nome": "Fernanda", "texto": "Atendem rápido, explicam o tratamento e respeitam o horário marcado."}, {"nome": "Carlos", "texto": "Fiz canal sem dor nenhuma. Recomendo demais."}, {"nome": "Aline", "texto": "Levo a família toda. Recepção muito educada."}]}, {"slug": "dra-helena-prado-odontologia", "nome": "Dra. Helena Prado Odontologia", "bairro": "Centro", "telefone": "(71) 90000-0003", "whatsapp": "5571900000003", "celular": true, "canal": "WhatsApp", "saudacao": "Dra. Helena", "avaliacoes": 142, "nota": 5.0, "instagram": "@drahelena.exemplo", "depoimentos": [{"nome": "Marina", "texto": "A Dra. Helena é extremamente cuidadosa e detalhista. Me senti acolhida em todas as consultas."}, {"nome": "Bruno", "texto": "Profissional excelente, explica cada etapa e tem muita paciência."}, {"nome": "Luíza", "texto": "Consultório aconchegante e atendimento personalizado de verdade."}]}, {"slug": "implante-buraquinho", "nome": "Implante Buraquinho", "bairro": "Buraquinho", "telefone": "(71) 90000-0004", "whatsapp": "5571900000004", "celular": true, "canal": "WhatsApp", "saudacao": "Dr. André", "avaliacoes": 128, "nota": 4.7, "instagram": "@implanteburaquinho.exemplo", "depoimentos": [{"nome": "Sérgio", "texto": "Equipe muito profissional. Me passaram segurança em todo o tratamento de implante."}, {"nome": "Regina", "texto": "Fui muito bem atendida, tudo explicado com clareza."}, {"nome": "Tiago", "texto": "Estrutura moderna e atendimento humano."}]}, {"slug": "clinica-odontologica-portao", "nome": "Clínica Odontológica Portão", "bairro": "Portão", "telefone": "(71) 3000-0005", "whatsapp": "", "celular": false, "canal": "Instagram do dono / visita (telefone fixo)", "saudacao": "Dra. Beatriz", "avaliacoes": 96, "nota": 4.8, "instagram": "@odontoportao.exemplo", "depoimentos": [{"nome": "Daniela", "texto": "Atendimento ótimo, minha filha perdeu o medo de dentista."}, {"nome": "Márcio", "texto": "Clínica organizada e com bons profissionais."}, {"nome": "Lúcia", "texto": "Sempre consigo horário rápido. Gosto muito."}]}, {"slug": "dr-marcos-lima-ortodontia", "nome": "Dr. Marcos Lima Ortodontia", "bairro": "Pitangueiras", "telefone": "(71) 90000-0006", "whatsapp": "5571900000006", "celular": true, "canal": "WhatsApp", "saudacao": "Dr. Marcos", "avaliacoes": 88, "nota": 4.9, "instagram": "@drmarcoslima.exemplo", "depoimentos": [{"nome": "Gabriela", "texto": "Tratamento com alinhadores muito bem acompanhado. O Dr. Marcos é super atencioso."}, {"nome": "Pedro", "texto": "Meu filho adora vir às consultas. Equipe paciente e simpática."}, {"nome": "Renata", "texto": "Sempre pontual e muito claro nas explicações."}]}, {"slug": "sorriso-kids-odontopediatria", "nome": "Sorriso Kids Odontopediatria", "bairro": "Recreio Ipitanga", "telefone": "(71) 90000-0007", "whatsapp": "5571900000007", "celular": true, "canal": "WhatsApp", "saudacao": "Dra. Larissa", "avaliacoes": 74, "nota": 5.0, "instagram": "@sorrisokids.exemplo", "depoimentos": [{"nome": "Vanessa", "texto": "Minha filha saiu da consulta pedindo para voltar! Ambiente lúdico e muito carinho."}, {"nome": "Rodrigo", "texto": "Paciência enorme com meu filho que tinha muito medo."}, {"nome": "Cláudia", "texto": "Explicam tudo para os pais com muita clareza."}]}, {"slug": "estudio-dental-jardim-aeroporto", "nome": "Estúdio Dental Jardim Aeroporto", "bairro": "Jardim Aeroporto", "telefone": "(71) 90000-0008", "whatsapp": "5571900000008", "celular": true, "canal": "WhatsApp", "saudacao": "Dr. Felipe", "avaliacoes": 61, "nota": 4.8, "instagram": "@estudiodental.exemplo", "depoimentos": [{"nome": "Isabela", "texto": "Ambiente lindo e atendimento de primeira. Recomendo muito."}, {"nome": "Thiago", "texto": "Profissional cuidadoso, tirou todas as minhas dúvidas."}, {"nome": "Carla", "texto": "Atendimento pontual e muito educado."}]}, {"slug": "odonto-itinga-familia", "nome": "Odonto Itinga Família", "bairro": "Itinga", "telefone": "(71) 90000-0009", "whatsapp": "5571900000009", "celular": true, "canal": "WhatsApp", "saudacao": "Dr. Jorge", "avaliacoes": 53, "nota": 4.6, "instagram": "@odontoitinga.exemplo", "depoimentos": [{"nome": "Rosana", "texto": "Atendimento atencioso e preço justo. Toda minha família se trata aqui."}, {"nome": "Anderson", "texto": "Resolveram minha dor de dente no mesmo dia."}, {"nome": "Kátia", "texto": "Equipe simpática e consultório limpo."}]}, {"slug": "clinica-atlantica-odontologia", "nome": "Clínica Atlântica Odontologia", "bairro": "Vilas do Atlântico", "telefone": "(71) 90000-0010", "whatsapp": "5571900000010", "celular": true, "canal": "WhatsApp", "saudacao": "Dra. Paula", "avaliacoes": 47, "nota": 4.9, "instagram": "@clinicaatlantica.exemplo", "depoimentos": [{"nome": "Letícia", "texto": "Profissionais muito competentes e atendimento super humano."}, {"nome": "Eduardo", "texto": "Gostei muito da estrutura e da explicação detalhada do tratamento."}, {"nome": "Mônica", "texto": "Atendimento excelente, me senti muito segura."}]}]};
+const ST=["Não enviado","Não chegou (1 tique)","Entregue (2 tiques cinza)","Lido (azul)","Respondeu","Conversando","Pediu preço","Fechou","Não quer contato"];
+const COR={"Não enviado":"#e5e7eb","Não chegou (1 tique)":"#fecaca","Entregue (2 tiques cinza)":"#e0e7ff","Lido (azul)":"#bfdbfe","Respondeu":"#bbf7d0","Conversando":"#86efac","Pediu preço":"#fde68a","Fechou":"#4ade80","Não quer contato":"#fca5a5"};
+const LS=k=>"inovasix:"+D.cidade+":"+k;
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(LS(k)))??d}catch{return d}};
+const set=(k,v)=>localStorage.setItem(LS(k),JSON.stringify(v));
+document.getElementById('cid').textContent=D.cidade;
+const nm=document.getElementById('meunome'),pe=document.getElementById('periodo');
+nm.value=get('meunome','');pe.value=get('periodo',new Date().getHours()<12?'bom dia':'boa tarde');
+nm.oninput=()=>{set('meunome',nm.value);render()};pe.onchange=()=>{set('periodo',pe.value);render()};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function passos(l){
+ const eu=nm.value||'<seu nome>',p=pe.value,P=p[0].toUpperCase()+p.slice(1),c=l.nome,s=l.saudacao;
+ const dep=l.depoimentos[0];
+ return [
+  {t:"Antes de enviar: grave o vídeo da prévia",n:"Grave 20 a 30 segundos do site no celular: topo, avaliações, endereço e o botão de agendar. O vídeo só vai depois que o lead responder."},
+  {t:"Dia 0 · Variante A",m:`${c}, ${p}! Aqui é o ${eu}, da InovaSix. Montei uma prévia de site pra vocês com as ${l.avaliacoes} avaliações do Google. Posso mandar um vídeo de 20 segundos mostrando?`,v:"A"},
+  {t:"Dia 0 · Variante B",m:`Oi, ${p}! Aqui é o WhatsApp da ${c}? Quem cuida da divulgação aí, é ${s.startsWith('Dra')?'a própria':'o próprio'} ${s}?`,n:"Se responderem, siga com a mensagem da Variante A.",v:"B"},
+  {t:"Respondeu \"pode\": mande o vídeo + esta mensagem",m:`Olha como ficou 👇 Já está com as avaliações reais de vocês e o botão de agendar pelo WhatsApp. Se gostar, coloco no ar com o nome da ${c} essa semana.`},
+  {t:"Se quem respondeu foi a recepção",m:`Obrigado! É uma prévia de site que fiz pra clínica, sem compromisso. Consegue mostrar esse vídeo pra ${s}? Ou me passa o melhor contato ${s.startsWith('Dra')?'dela':'dele'}?`},
+  {t:"Quer saber mais",m:`Funciona assim: o site já está pronto. ${dep.nome} escreveu no Google que "${dep.texto.split('.')[0].toLowerCase()}", e é isso que aparece pra quem procura dentista em ${D.cidade} no Google. Eu coloco no ar com domínio próprio (www.${l.slug.replace(/-/g,'')}.com.br), ajusto fotos e serviços e cuido da hospedagem. Você só paga depois de ver no ar e aprovar. Posso colocar no ar essa semana? Se quiser conhecer a InovaSix: https://inovasix.com.br/`},
+  {t:"Dia 2 · Lembrete",m:`${s}, conseguiu ver? É rapidinho, só um vídeo de 20s do site que fiz pra ${c} 🙂`},
+  {t:"Dia 4 · Mude de canal",n:`Instagram do dono (${l.instagram}) ou uma ligação de 1 minuto para ${l.telefone}.`},
+  {t:"Dia 7 · Visita",n:`Passe na clínica (${l.bairro}) com o site aberto no celular.`},
+  {t:"Dia 10 · Encerramento",m:`Vou deixar a prévia da ${c} guardada. Se um dia quiser colocar no ar, é só me chamar.`,n:"Depois desta, pare."},
+  {t:"Quando fechar",n:"Peça ao Claude: \"O lead "+c+" fechou, publica na Vercel\". Cole aqui o link publicado e peça as fotos reais à clínica."}
+ ];
+}
+function render(){
+ const cont={};ST.forEach(s=>cont[s]=0);
+ const fun={};
+ const box=document.getElementById('leads');box.innerHTML='';
+ D.leads.forEach(l=>{
+  const k=l.slug,st=get(k+':status','Não enviado'),va=get(k+':var','A'),ca=get(k+':canal',l.celular?'WhatsApp':'Instagram do dono');
+  cont[st]++;const fk=ca+' · variante '+va;fun[fk]=fun[fk]||{env:0,resp:0,fech:0};
+  if(st!=='Não enviado')fun[fk].env++; if(["Respondeu","Conversando","Pediu preço","Fechou"].includes(st))fun[fk].resp++; if(st==='Fechou')fun[fk].fech++;
+  const el=document.createElement('details');el.className='lead';el.open=get(k+':open',false);
+  el.ontoggle=()=>set(k+':open',el.open);
+  const ps=passos(l).map((p,i)=>{
+   const wa=p.m&&l.whatsapp?`<a class="bt wa" target="_blank" rel="noopener" href="https://wa.me/${l.whatsapp}?text=${encodeURIComponent(p.m)}">Abrir no WhatsApp</a>`:'';
+   const cp=p.m?`<button data-c="${esc(p.m)}">Copiar texto</button>`:'';
+   return `<div class="passo"><h4>${i}. ${esc(p.t)}</h4>${p.m?`<div class="msg">${esc(p.m)}</div>`:''}${p.n?`<p class="nota">${esc(p.n)}</p>`:''}<div class="row">${wa}${cp}</div></div>`}).join('');
+  el.innerHTML=`<summary><span><b>${esc(l.nome)}</b><br><span class="meta">${esc(l.bairro)} · ${l.nota} ★ · ${l.avaliacoes} avaliações · ${esc(l.telefone)} ${l.celular?'':'<span class="fixo">(fixo: não tem WhatsApp)</span>'}</span></span><span class="st" style="background:${COR[st]}">${esc(st)}</span></summary>
+  <div class="body"><div class="row" style="margin-bottom:8px">
+   <label>Status <select data-k="${k}:status">${ST.map(s=>`<option${s===st?' selected':''}>${s}</option>`).join('')}</select></label>
+   <label>Canal <select data-k="${k}:canal">${["WhatsApp","Instagram do dono","Ligação","Visita"].map(s=>`<option${s===ca?' selected':''}>${s}</option>`).join('')}</select></label>
+   <label>Variante <select data-k="${k}:var"><option${va==='A'?' selected':''}>A</option><option${va==='B'?' selected':''}>B</option></select></label>
+   <a class="bt" href="site/${k}/" target="_blank">Ver site</a></div>
+   <p class="nota">Canal recomendado: ${esc(l.canal)} · Instagram: ${esc(l.instagram)}</p>
+   <textarea data-k="${k}:notas" placeholder="Anotações">${esc(get(k+':notas',''))}</textarea>${ps}</div>`;
+  box.appendChild(el);
+ });
+ document.getElementById('resumo').innerHTML=ST.map(s=>`<span class="pill" style="background:${COR[s]}">${s}<b>${cont[s]}</b></span>`).join('');
+ document.getElementById('funil').innerHTML='<table><tr><th>Canal · variante</th><th>Enviados</th><th>Responderam</th><th>Fecharam</th></tr>'+Object.entries(fun).map(([k,v])=>`<tr><td>${k}</td><td>${v.env}</td><td>${v.resp}</td><td>${v.fech}</td></tr>`).join('')+'</table>';
+}
+document.addEventListener('change',e=>{const k=e.target.dataset.k;if(k&&e.target.tagName==='SELECT'){set(k,e.target.value);render()}});
+document.addEventListener('input',e=>{const k=e.target.dataset.k;if(k&&e.target.tagName==='TEXTAREA')set(k,e.target.value)});
+document.addEventListener('click',e=>{const c=e.target.dataset&&e.target.dataset.c;if(c){navigator.clipboard.writeText(c);e.target.textContent='Copiado!';setTimeout(()=>e.target.textContent='Copiar texto',1200)}});
+render();
+</script></body></html>

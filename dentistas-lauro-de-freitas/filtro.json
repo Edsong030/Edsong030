@@ -1,0 +1,152 @@
+{
+  "entram": [
+    {
+      "nome": "Clínica Sorriso Vilas",
+      "nota": 4.9,
+      "avaliacoes": 214,
+      "endereco": "Rua Exemplo, 120 - Vilas do Atlântico, Lauro de Freitas - BA",
+      "bairro": "Vilas do Atlântico",
+      "cidade": "Lauro de Freitas",
+      "telefone": "(71) 90000-0001",
+      "horario": "Seg a sex 8h–18h · Sáb 8h–12h",
+      "site": "https://instagram.com/sorrisovilas.exemplo",
+      "celular": true,
+      "canal": "WhatsApp"
+    },
+    {
+      "nome": "Odonto Ipitanga",
+      "nota": 4.8,
+      "avaliacoes": 167,
+      "endereco": "Av. Exemplo, 455 - Ipitanga, Lauro de Freitas - BA",
+      "bairro": "Ipitanga",
+      "cidade": "Lauro de Freitas",
+      "telefone": "(71) 90000-0002",
+      "horario": "Seg a sex 8h–19h",
+      "site": "",
+      "celular": true,
+      "canal": "WhatsApp"
+    },
+    {
+      "nome": "Dra. Helena Prado Odontologia",
+      "nota": 5.0,
+      "avaliacoes": 142,
+      "endereco": "Rua Exemplo, 30, sala 204 - Centro, Lauro de Freitas - BA",
+      "bairro": "Centro",
+      "cidade": "Lauro de Freitas",
+      "telefone": "(71) 90000-0003",
+      "horario": "Seg a sex 9h–18h",
+      "site": "https://linktr.ee/drahelena.exemplo",
+      "celular": true,
+      "canal": "WhatsApp"
+    },
+    {
+      "nome": "Implante Buraquinho",
+      "nota": 4.7,
+      "avaliacoes": 128,
+      "endereco": "Rua Exemplo, 88 - Buraquinho, Lauro de Freitas - BA",
+      "bairro": "Buraquinho",
+      "cidade": "Lauro de Freitas",
+      "telefone": "(71) 90000-0004",
+      "horario": "Seg a sex 8h–18h · Sáb 8h–13h",
+      "site": "",
+      "celular": true,
+      "canal": "WhatsApp"
+    },
+    {
+      "nome": "Clínica Odontológica Portão",
+      "nota": 4.8,
+      "avaliacoes": 96,
+      "endereco": "Estrada Exemplo, 1.200 - Portão, Lauro de Freitas - BA",
+      "bairro": "Portão",
+      "cidade": "Lauro de Freitas",
+      "telefone": "(71) 3000-0005",
+      "horario": "Seg a sex 8h–17h",
+      "site": "https://instagram.com/odontoportao.exemplo",
+      "celular": false,
+      "canal": "Instagram do dono / visita (telefone fixo)"
+    },
+    {
+      "nome": "Dr. Marcos Lima Ortodontia",
+      "nota": 4.9,
+      "avaliacoes": 88,
+      "endereco": "Rua Exemplo, 15 - Pitangueiras, Lauro de Freitas - BA",
+      "bairro": "Pitangueiras",
+      "cidade": "Lauro de Freitas",
+      "telefone": "(71) 90000-0006",
+      "horario": "Seg a sex 8h–18h",
+      "site": "https://wa.me/5571900000006",
+      "celular": true,
+      "canal": "WhatsApp"
+    },
+    {
+      "nome": "Sorriso Kids Odontopediatria",
+      "nota": 5.0,
+      "avaliacoes": 74,
+      "endereco": "Rua Exemplo, 200 - Recreio Ipitanga, Lauro de Freitas - BA",
+      "bairro": "Recreio Ipitanga",
+      "cidade": "Lauro de Freitas",
+      "telefone": "(71) 90000-0007",
+      "horario": "Seg a sex 8h–17h · Sáb 8h–12h",
+      "site": "",
+      "celular": true,
+      "canal": "WhatsApp"
+    },
+    {
+      "nome": "Estúdio Dental Jardim Aeroporto",
+      "nota": 4.8,
+      "avaliacoes": 61,
+      "endereco": "Rua Exemplo, 77 - Jardim Aeroporto, Lauro de Freitas - BA",
+      "bairro": "Jardim Aeroporto",
+      "cidade": "Lauro de Freitas",
+      "telefone": "(71) 90000-0008",
+      "horario": "Seg a sex 9h–19h",
+      "site": "https://instagram.com/estudiodental.exemplo",
+      "celular": true,
+      "canal": "WhatsApp"
+    },
+    {
+      "nome": "Odonto Itinga Família",
+      "nota": 4.6,
+      "avaliacoes": 53,
+      "endereco": "Rua Exemplo, 510 - Itinga, Lauro de Freitas - BA",
+      "bairro": "Itinga",
+      "cidade": "Lauro de Freitas",
+      "telefone": "(71) 90000-0009",
+      "horario": "Seg a sáb 8h–18h",
+      "site": "",
+      "celular": true,
+      "canal": "WhatsApp"
+    },
+    {
+      "nome": "Clínica Atlântica Odontologia",
+      "nota": 4.9,
+      "avaliacoes": 47,
+      "endereco": "Rua Exemplo, 9 - Vilas do Atlântico, Lauro de Freitas - BA",
+      "bairro": "Vilas do Atlântico",
+      "cidade": "Lauro de Freitas",
+      "telefone": "(71) 90000-0010",
+      "horario": "Seg a sex 8h–18h",
+      "site": "https://bit.ly/atlantica-exemplo",
+      "celular": true,
+      "canal": "WhatsApp"
+    }
+  ],
+  "fora": [
+    [
+      "OdontoCompany Lauro de Freitas",
+      "franquia/rede"
+    ],
+    [
+      "Clínica Dente Bonito",
+      "já tem site próprio (https://www.dentebonito-exemplo.com.br)"
+    ],
+    [
+      "Odonto Stella Maris",
+      "fora da cidade (Salvador)"
+    ],
+    [
+      "Consultório Dr. Paulo",
+      "nota 4.2 abaixo de 4.5"
+    ]
+  ]
+}

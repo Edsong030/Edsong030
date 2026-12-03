@@ -1,0 +1,527 @@
+{
+  "_aviso": "DADOS FICTÍCIOS DE TESTE",
+  "nicho": "dentistas",
+  "cidade": "Lauro de Freitas",
+  "leads": [
+    {
+      "slug": "clinica-sorriso-vilas",
+      "nome": "Clínica Sorriso Vilas",
+      "bairro": "Vilas do Atlântico",
+      "cidade": "Lauro de Freitas",
+      "endereco": "Rua Exemplo, 120 - Vilas do Atlântico, Lauro de Freitas - BA",
+      "telefone": "(71) 90000-0001",
+      "whatsapp": "5571900000001",
+      "celular": true,
+      "canal": "WhatsApp",
+      "horario": "Seg a sex 8h–18h · Sáb 8h–12h",
+      "nota": 4.9,
+      "avaliacoes": 214,
+      "instagram": "@sorrisovilas.exemplo",
+      "saudacao": "Dra. Camila",
+      "profissional": "Dra. Camila Rocha (nome fictício)",
+      "cro": "",
+      "tratamentos": [
+        "Implantes dentários",
+        "Lentes de contato dental",
+        "Clareamento",
+        "Ortodontia e alinhadores",
+        "Clínico geral"
+      ],
+      "hero": "Seu sorriso em boas mãos, pertinho da praia de Vilas",
+      "convenios": [],
+      "depoimentos": [
+        {
+          "nome": "Juliana",
+          "texto": "Atendimento impecável do começo ao fim. A Dra. explica tudo com calma e o consultório é muito confortável."
+        },
+        {
+          "nome": "Ricardo",
+          "texto": "Fiz meu implante aqui e fui muito bem tratado. Equipe pontual e atenciosa."
+        },
+        {
+          "nome": "Patrícia",
+          "texto": "Clínica linda, limpinha e com profissionais que passam muita segurança."
+        }
+      ],
+      "fotos": [],
+      "tema": {
+        "cor": "#0f6e8c",
+        "destaque": "#c9a24a",
+        "fundo": "#f6fbfc",
+        "texto": "#12313b",
+        "fonte_titulo": "Playfair Display",
+        "fonte_texto": "Inter",
+        "layout": "split"
+      }
+    },
+    {
+      "slug": "odonto-ipitanga",
+      "nome": "Odonto Ipitanga",
+      "bairro": "Ipitanga",
+      "cidade": "Lauro de Freitas",
+      "endereco": "Av. Exemplo, 455 - Ipitanga, Lauro de Freitas - BA",
+      "telefone": "(71) 90000-0002",
+      "whatsapp": "5571900000002",
+      "celular": true,
+      "canal": "WhatsApp",
+      "horario": "Seg a sex 8h–19h",
+      "nota": 4.8,
+      "avaliacoes": 167,
+      "instagram": "@odontoipitanga.exemplo",
+      "saudacao": "Dr. Rafael",
+      "profissional": "Dr. Rafael Souza (nome fictício)",
+      "cro": "",
+      "tratamentos": [
+        "Clínico geral",
+        "Ortodontia",
+        "Tratamento de canal",
+        "Próteses",
+        "Limpeza e prevenção"
+      ],
+      "hero": "Cuidado completo para o sorriso da sua família",
+      "convenios": [
+        "Bradesco Dental",
+        "Amil Dental",
+        "SulAmérica"
+      ],
+      "depoimentos": [
+        {
+          "nome": "Fernanda",
+          "texto": "Atendem rápido, explicam o tratamento e respeitam o horário marcado."
+        },
+        {
+          "nome": "Carlos",
+          "texto": "Fiz canal sem dor nenhuma. Recomendo demais."
+        },
+        {
+          "nome": "Aline",
+          "texto": "Levo a família toda. Recepção muito educada."
+        }
+      ],
+      "fotos": [],
+      "tema": {
+        "cor": "#1d4ed8",
+        "destaque": "#38bdf8",
+        "fundo": "#f5f8ff",
+        "texto": "#0f1b3d",
+        "fonte_titulo": "Manrope",
+        "fonte_texto": "Manrope",
+        "layout": "centro"
+      }
+    },
+    {
+      "slug": "dra-helena-prado-odontologia",
+      "nome": "Dra. Helena Prado Odontologia",
+      "bairro": "Centro",
+      "cidade": "Lauro de Freitas",
+      "endereco": "Rua Exemplo, 30, sala 204 - Centro, Lauro de Freitas - BA",
+      "telefone": "(71) 90000-0003",
+      "whatsapp": "5571900000003",
+      "celular": true,
+      "canal": "WhatsApp",
+      "horario": "Seg a sex 9h–18h",
+      "nota": 5.0,
+      "avaliacoes": 142,
+      "instagram": "@drahelena.exemplo",
+      "saudacao": "Dra. Helena",
+      "profissional": "Dra. Helena Prado (nome fictício)",
+      "cro": "",
+      "tratamentos": [
+        "Lentes de contato dental",
+        "Facetas em resina",
+        "Clareamento",
+        "Harmonia do sorriso",
+        "Clínico geral"
+      ],
+      "hero": "Odontologia estética com atenção a cada detalhe",
+      "convenios": [],
+      "depoimentos": [
+        {
+          "nome": "Marina",
+          "texto": "A Dra. Helena é extremamente cuidadosa e detalhista. Me senti acolhida em todas as consultas."
+        },
+        {
+          "nome": "Bruno",
+          "texto": "Profissional excelente, explica cada etapa e tem muita paciência."
+        },
+        {
+          "nome": "Luíza",
+          "texto": "Consultório aconchegante e atendimento personalizado de verdade."
+        }
+      ],
+      "fotos": [],
+      "tema": {
+        "cor": "#2a7f74",
+        "destaque": "#d4af6a",
+        "fundo": "#fbf9f5",
+        "texto": "#1f2d2a",
+        "fonte_titulo": "Cormorant Garamond",
+        "fonte_texto": "Lato",
+        "layout": "split"
+      }
+    },
+    {
+      "slug": "implante-buraquinho",
+      "nome": "Implante Buraquinho",
+      "bairro": "Buraquinho",
+      "cidade": "Lauro de Freitas",
+      "endereco": "Rua Exemplo, 88 - Buraquinho, Lauro de Freitas - BA",
+      "telefone": "(71) 90000-0004",
+      "whatsapp": "5571900000004",
+      "celular": true,
+      "canal": "WhatsApp",
+      "horario": "Seg a sex 8h–18h · Sáb 8h–13h",
+      "nota": 4.7,
+      "avaliacoes": 128,
+      "instagram": "@implanteburaquinho.exemplo",
+      "saudacao": "Dr. André",
+      "profissional": "Dr. André Menezes (nome fictício)",
+      "cro": "",
+      "tratamentos": [
+        "Implantes dentários",
+        "Prótese sobre implante",
+        "Enxerto ósseo",
+        "Próteses removíveis",
+        "Clínico geral"
+      ],
+      "hero": "Volte a sorrir e mastigar com confiança",
+      "convenios": [],
+      "depoimentos": [
+        {
+          "nome": "Sérgio",
+          "texto": "Equipe muito profissional. Me passaram segurança em todo o tratamento de implante."
+        },
+        {
+          "nome": "Regina",
+          "texto": "Fui muito bem atendida, tudo explicado com clareza."
+        },
+        {
+          "nome": "Tiago",
+          "texto": "Estrutura moderna e atendimento humano."
+        }
+      ],
+      "fotos": [],
+      "tema": {
+        "cor": "#0b3a5b",
+        "destaque": "#2bb3a3",
+        "fundo": "#f3f7f9",
+        "texto": "#0b2233",
+        "fonte_titulo": "Sora",
+        "fonte_texto": "Inter",
+        "layout": "cheio"
+      }
+    },
+    {
+      "slug": "clinica-odontologica-portao",
+      "nome": "Clínica Odontológica Portão",
+      "bairro": "Portão",
+      "cidade": "Lauro de Freitas",
+      "endereco": "Estrada Exemplo, 1.200 - Portão, Lauro de Freitas - BA",
+      "telefone": "(71) 3000-0005",
+      "whatsapp": "",
+      "celular": false,
+      "canal": "Instagram do dono / visita (telefone fixo)",
+      "horario": "Seg a sex 8h–17h",
+      "nota": 4.8,
+      "avaliacoes": 96,
+      "instagram": "@odontoportao.exemplo",
+      "saudacao": "Dra. Beatriz",
+      "profissional": "Dra. Beatriz Nunes (nome fictício)",
+      "cro": "",
+      "tratamentos": [
+        "Clínico geral",
+        "Ortodontia",
+        "Odontopediatria",
+        "Clareamento",
+        "Próteses"
+      ],
+      "hero": "Atendimento odontológico de confiança no Portão",
+      "convenios": [
+        "Odontoprev",
+        "Hapvida"
+      ],
+      "depoimentos": [
+        {
+          "nome": "Daniela",
+          "texto": "Atendimento ótimo, minha filha perdeu o medo de dentista."
+        },
+        {
+          "nome": "Márcio",
+          "texto": "Clínica organizada e com bons profissionais."
+        },
+        {
+          "nome": "Lúcia",
+          "texto": "Sempre consigo horário rápido. Gosto muito."
+        }
+      ],
+      "fotos": [],
+      "tema": {
+        "cor": "#0e7490",
+        "destaque": "#f59e0b",
+        "fundo": "#f7fbfc",
+        "texto": "#123",
+        "fonte_titulo": "Nunito Sans",
+        "fonte_texto": "Nunito Sans",
+        "layout": "centro"
+      }
+    },
+    {
+      "slug": "dr-marcos-lima-ortodontia",
+      "nome": "Dr. Marcos Lima Ortodontia",
+      "bairro": "Pitangueiras",
+      "cidade": "Lauro de Freitas",
+      "endereco": "Rua Exemplo, 15 - Pitangueiras, Lauro de Freitas - BA",
+      "telefone": "(71) 90000-0006",
+      "whatsapp": "5571900000006",
+      "celular": true,
+      "canal": "WhatsApp",
+      "horario": "Seg a sex 8h–18h",
+      "nota": 4.9,
+      "avaliacoes": 88,
+      "instagram": "@drmarcoslima.exemplo",
+      "saudacao": "Dr. Marcos",
+      "profissional": "Dr. Marcos Lima (nome fictício)",
+      "cro": "",
+      "tratamentos": [
+        "Aparelho fixo",
+        "Alinhadores invisíveis",
+        "Ortodontia infantil",
+        "Contenção",
+        "Clínico geral"
+      ],
+      "hero": "Dentes alinhados, com acompanhamento de perto",
+      "convenios": [],
+      "depoimentos": [
+        {
+          "nome": "Gabriela",
+          "texto": "Tratamento com alinhadores muito bem acompanhado. O Dr. Marcos é super atencioso."
+        },
+        {
+          "nome": "Pedro",
+          "texto": "Meu filho adora vir às consultas. Equipe paciente e simpática."
+        },
+        {
+          "nome": "Renata",
+          "texto": "Sempre pontual e muito claro nas explicações."
+        }
+      ],
+      "fotos": [],
+      "tema": {
+        "cor": "#334155",
+        "destaque": "#14b8a6",
+        "fundo": "#f8fafc",
+        "texto": "#0f172a",
+        "fonte_titulo": "DM Serif Display",
+        "fonte_texto": "DM Sans",
+        "layout": "split"
+      }
+    },
+    {
+      "slug": "sorriso-kids-odontopediatria",
+      "nome": "Sorriso Kids Odontopediatria",
+      "bairro": "Recreio Ipitanga",
+      "cidade": "Lauro de Freitas",
+      "endereco": "Rua Exemplo, 200 - Recreio Ipitanga, Lauro de Freitas - BA",
+      "telefone": "(71) 90000-0007",
+      "whatsapp": "5571900000007",
+      "celular": true,
+      "canal": "WhatsApp",
+      "horario": "Seg a sex 8h–17h · Sáb 8h–12h",
+      "nota": 5.0,
+      "avaliacoes": 74,
+      "instagram": "@sorrisokids.exemplo",
+      "saudacao": "Dra. Larissa",
+      "profissional": "Dra. Larissa Campos (nome fictício)",
+      "cro": "",
+      "tratamentos": [
+        "Primeira consulta do bebê",
+        "Prevenção e flúor",
+        "Selantes",
+        "Restaurações infantis",
+        "Orientação aos pais"
+      ],
+      "hero": "Dentista que criança gosta de visitar",
+      "convenios": [],
+      "depoimentos": [
+        {
+          "nome": "Vanessa",
+          "texto": "Minha filha saiu da consulta pedindo para voltar! Ambiente lúdico e muito carinho."
+        },
+        {
+          "nome": "Rodrigo",
+          "texto": "Paciência enorme com meu filho que tinha muito medo."
+        },
+        {
+          "nome": "Cláudia",
+          "texto": "Explicam tudo para os pais com muita clareza."
+        }
+      ],
+      "fotos": [],
+      "tema": {
+        "cor": "#0891b2",
+        "destaque": "#f472b6",
+        "fundo": "#f0fbff",
+        "texto": "#0c2d3a",
+        "fonte_titulo": "Baloo 2",
+        "fonte_texto": "Nunito",
+        "layout": "cheio"
+      }
+    },
+    {
+      "slug": "estudio-dental-jardim-aeroporto",
+      "nome": "Estúdio Dental Jardim Aeroporto",
+      "bairro": "Jardim Aeroporto",
+      "cidade": "Lauro de Freitas",
+      "endereco": "Rua Exemplo, 77 - Jardim Aeroporto, Lauro de Freitas - BA",
+      "telefone": "(71) 90000-0008",
+      "whatsapp": "5571900000008",
+      "celular": true,
+      "canal": "WhatsApp",
+      "horario": "Seg a sex 9h–19h",
+      "nota": 4.8,
+      "avaliacoes": 61,
+      "instagram": "@estudiodental.exemplo",
+      "saudacao": "Dr. Felipe",
+      "profissional": "Dr. Felipe Araújo (nome fictício)",
+      "cro": "",
+      "tratamentos": [
+        "Lentes de contato dental",
+        "Clareamento",
+        "Implantes",
+        "Ortodontia",
+        "Clínico geral"
+      ],
+      "hero": "Estética dental com acabamento de estúdio",
+      "convenios": [],
+      "depoimentos": [
+        {
+          "nome": "Isabela",
+          "texto": "Ambiente lindo e atendimento de primeira. Recomendo muito."
+        },
+        {
+          "nome": "Thiago",
+          "texto": "Profissional cuidadoso, tirou todas as minhas dúvidas."
+        },
+        {
+          "nome": "Carla",
+          "texto": "Atendimento pontual e muito educado."
+        }
+      ],
+      "fotos": [],
+      "tema": {
+        "cor": "#111827",
+        "destaque": "#c8a96a",
+        "fundo": "#faf8f4",
+        "texto": "#111827",
+        "fonte_titulo": "Libre Baskerville",
+        "fonte_texto": "Work Sans",
+        "layout": "split"
+      }
+    },
+    {
+      "slug": "odonto-itinga-familia",
+      "nome": "Odonto Itinga Família",
+      "bairro": "Itinga",
+      "cidade": "Lauro de Freitas",
+      "endereco": "Rua Exemplo, 510 - Itinga, Lauro de Freitas - BA",
+      "telefone": "(71) 90000-0009",
+      "whatsapp": "5571900000009",
+      "celular": true,
+      "canal": "WhatsApp",
+      "horario": "Seg a sáb 8h–18h",
+      "nota": 4.6,
+      "avaliacoes": 53,
+      "instagram": "@odontoitinga.exemplo",
+      "saudacao": "Dr. Jorge",
+      "profissional": "Dr. Jorge Santos (nome fictício)",
+      "cro": "",
+      "tratamentos": [
+        "Clínico geral",
+        "Extrações",
+        "Tratamento de canal",
+        "Próteses",
+        "Odontopediatria"
+      ],
+      "hero": "Dentista perto de casa, para toda a família",
+      "convenios": [
+        "Uniodonto",
+        "Amil Dental"
+      ],
+      "depoimentos": [
+        {
+          "nome": "Rosana",
+          "texto": "Atendimento atencioso e preço justo. Toda minha família se trata aqui."
+        },
+        {
+          "nome": "Anderson",
+          "texto": "Resolveram minha dor de dente no mesmo dia."
+        },
+        {
+          "nome": "Kátia",
+          "texto": "Equipe simpática e consultório limpo."
+        }
+      ],
+      "fotos": [],
+      "tema": {
+        "cor": "#15803d",
+        "destaque": "#0ea5e9",
+        "fundo": "#f6fbf7",
+        "texto": "#10291a",
+        "fonte_titulo": "Poppins",
+        "fonte_texto": "Poppins",
+        "layout": "centro"
+      }
+    },
+    {
+      "slug": "clinica-atlantica-odontologia",
+      "nome": "Clínica Atlântica Odontologia",
+      "bairro": "Vilas do Atlântico",
+      "cidade": "Lauro de Freitas",
+      "endereco": "Rua Exemplo, 9 - Vilas do Atlântico, Lauro de Freitas - BA",
+      "telefone": "(71) 90000-0010",
+      "whatsapp": "5571900000010",
+      "celular": true,
+      "canal": "WhatsApp",
+      "horario": "Seg a sex 8h–18h",
+      "nota": 4.9,
+      "avaliacoes": 47,
+      "instagram": "@clinicaatlantica.exemplo",
+      "saudacao": "Dra. Paula",
+      "profissional": "Dra. Paula Viana (nome fictício)",
+      "cro": "",
+      "tratamentos": [
+        "Implantes",
+        "Ortodontia e alinhadores",
+        "Clareamento",
+        "Periodontia",
+        "Clínico geral"
+      ],
+      "hero": "Odontologia moderna em Vilas do Atlântico",
+      "convenios": [],
+      "depoimentos": [
+        {
+          "nome": "Letícia",
+          "texto": "Profissionais muito competentes e atendimento super humano."
+        },
+        {
+          "nome": "Eduardo",
+          "texto": "Gostei muito da estrutura e da explicação detalhada do tratamento."
+        },
+        {
+          "nome": "Mônica",
+          "texto": "Atendimento excelente, me senti muito segura."
+        }
+      ],
+      "fotos": [],
+      "tema": {
+        "cor": "#155e75",
+        "destaque": "#e0b45c",
+        "fundo": "#f5fafb",
+        "texto": "#0d2a33",
+        "fonte_titulo": "Fraunces",
+        "fonte_texto": "Outfit",
+        "layout": "cheio"
+      }
+    }
+  ]
+}
